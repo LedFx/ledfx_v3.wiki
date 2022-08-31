@@ -1,1 +1,1 @@
-Welcome to the ledfx_rewrite wiki!
+Welcome to the LedFx V3 wiki!
