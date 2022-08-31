@@ -2,3 +2,5 @@
 2. `git clone https://github.com/ledfx/ledfx_rewrite`
 3. `cd ledfx_rewrite`
 4. `go run ./cmd/ledfx/`
+
+Note - Difficult to get audio into WSL. 
