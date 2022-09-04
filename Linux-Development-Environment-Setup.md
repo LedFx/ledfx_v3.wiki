@@ -14,4 +14,4 @@ sudo ldconfig
 3. `cd ledfx_rewrite`
 4. `go run ./cmd/ledfx/`
 
-Note - Difficult to get audio into WSL. 
+Note - Difficult to get audio into WSL. Recommended to install to a native linux machine (eg. raspberry pi) and connect via vscode remote ssh.
