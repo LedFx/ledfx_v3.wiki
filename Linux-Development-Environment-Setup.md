@@ -8,6 +8,7 @@ cd portaudio/
 autoreconf -fiv
 ./configure
 sudo make -j4 install
+export LD_LIBRARY_PATH='$LD_LIBRARY_PATH:/usr/local/lib'
 sudo ldconfig
 ```
 
