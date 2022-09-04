@@ -1,6 +1,6 @@
-1. `sudo apt install git build-essential pkg-config libportaudio2 portaudio19-dev aubio-tools libasound-dev libportaudiocpp0 libsamplerate0 libsamplerate0-dev libaubio-dev libaubio-doc`
+1. `sudo apt install git build-essential pkg-config libsamplerate0 libsamplerate0-dev aubio-tools libasound-dev libaubio-dev libaubio-doc`
 
-[Optional, Recommended - install Portaudio with Pulseaudio support]
+Recommended - install Portaudio with Pulseaudio support:
 ```
 sudo apt-get install libpulse-dev autoconf automake make libtool 
 git clone https://github.com/illuusio/portaudio
@@ -10,6 +10,12 @@ autoreconf -fiv
 sudo make -j4 install
 sudo ldconfig
 ```
+
+If you would rather install Portaudio without PulseAudio support:
+`sudo apt install libportaudio2 portaudio19-dev libportaudiocpp0`
+
+_Note - you cannot have both installations of Portaudio, it will cause errors: https://stackoverflow.com/questions/54968501/how-to-fix-portaudio-error-portaudio-not-initialized_
+
 2. `git clone https://github.com/ledfx/ledfx_rewrite`
 3. `cd ledfx_rewrite`
 4. `go run ./cmd/ledfx/`
